@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="185" height="34" viewBox="0 0 185 34" role="img" aria-label="Email: Get in touch">
+  <title>Email</title>
+  <rect x="0.5" y="0.5" width="184.0" height="33" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <path d="M8 0.5H64.3V33.5H8A7.5 7.5 0 0 1 0.5 26V8A7.5 7.5 0 0 1 8 0.5Z" fill="#161b22"/>
+  <text x="12" y="22" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#2dd4bf">Email</text>
+  <text x="76.3" y="22" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#e6edf3">Get in touch</text>
+</svg>
